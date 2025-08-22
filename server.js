@@ -20,7 +20,6 @@ app.get('/princesas',(req,res) => {
 app.get("/princesa/:id", (req,res) => {
 
     let id = req.params.id;
-
     id= parseInt(id);
     const princesa = princesas.find(b => b.id === id);
 
