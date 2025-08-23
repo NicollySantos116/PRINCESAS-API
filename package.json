@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "cls && nodemon server.js"
+    "dev": "cls && nodemon server.js",
+    "start": "node server.js"
   },
   "author": "Nicolly Rodrigues de Souza Santos",
   "license": "MIT",
@@ -13,5 +14,13 @@
   "dependencies": {
     "express": "^5.1.0",
     "nodemon": "^3.1.10"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NicollySantos116/PRINCESAS-API.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NicollySantos116/PRINCESAS-API/issues"
+  },
+  "homepage": "https://github.com/NicollySantos116/PRINCESAS-API#readme"
 }

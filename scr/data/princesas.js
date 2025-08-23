@@ -30,7 +30,7 @@ export default [
         poder_especial: "Estratégia militar e coragem",
         animal_companheiro: "Mushu (dragão)",
         descricao: "Guerreira que se disfarçou de homem para salvar seu pai.",
-        ativa: true,
+        ativa: false,
     },
     {
         id: 4,

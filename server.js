@@ -63,9 +63,9 @@ app.get("/princesas/reino/:reino", (req,res) =>{
 
 // Rota para buscar princesas vivas
 app.get("/princesas/vivos/sim", (req,res) =>{
-    const resultado = princesas.filter((b) => !b.status);
+    const resultado = princesas.filter((b) => b.ativa === true);
 
-    if(resultado){
+    if(resultado.length > 0){
         res.status(200).json(resultado)
     } else{
         res.status(404).json({erro: "Nenhuma princesa viva encontrada ❌"})
